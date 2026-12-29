@@ -1,9 +1,9 @@
 {
-  "name": "pixel-art-skill",
-  "version": "1.0.0",
-  "type": "module",
-  "private": true,
-  "dependencies": {
-    "sharp": "^0.33.0"
-  }
+    "private":  true,
+    "name":  "pixel-art-skill",
+    "version":  "1.0.0",
+    "type":  "module",
+    "dependencies":  {
+                         "sharp":  "^0.33.0"
+                     }
 }
